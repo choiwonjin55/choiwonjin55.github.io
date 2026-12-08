@@ -18,14 +18,14 @@ BLOG_DESCRIPTION = "데이터 분석과 AI, 경제, 일상에 관한 생각을 �
 HOME_PAGES = {
     "index.html": {
         "title": "Wonjin · 데이터 사이언티스트 최원진",
-        "description": "데이터의 맥락을 이해하고 가설을 검증해 운영 가능한 AI 시스템을 만듭니다. 프로젝트 경험과 데이터 분석, AI에 관한 기록을 공유합니다.",
+        "description": "반도체 제조시설과 물류센터에서 예지보전·이상탐지 모델을 개발하고 현장에 적용한 데이터 사이언티스트 최원진의 포트폴리오입니다.",
         "path": "/", "locale": "ko_KR",
         "image": "/assets/og/home-ko-v1.png",
         "image_alt": "Wonjin — 데이터 사이언티스트 최원진. 데이터의 맥락을 읽고, 작동하는 AI를 만듭니다.",
     },
     "index-en.html": {
-        "title": "Wonjin Choi · Data Scientist & AI Engineer",
-        "description": "I build operational AI systems through data analysis and hypothesis testing. Explore my projects and notes on data and AI.",
+        "title": "Wonjin Choi · Data Scientist",
+        "description": "Wonjin Choi is a data scientist who develops and deploys predictive maintenance and anomaly detection models in semiconductor manufacturing and logistics.",
         "path": "/index-en.html", "locale": "en_US",
         "image": "/assets/og/home-en-v1.png",
         "image_alt": "Wonjin — Data Scientist & AI Engineer. From data and hypotheses to working AI systems.",
